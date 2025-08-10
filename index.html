@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Licia Store - Premium Blox Fruits Services</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Bungee&family=Poppins:wght@400;500;600&family=Rubik:wght@400;700&display=swap');
+        
+        :root {
+            --primary: #ff6b00;
+            --secondary: #ffd700;
+            --dark: #1a1a2e;
+            --light: #ffffff;
+            --accent: #4ecca3;
+            --card-bg: rgba(40, 40, 70, 0.7);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--dark);
+            color: var(--light);
+            background-image: url('back.jpeg');
+            background-size: cover;
+            background-attachment: fixed;
+            line-height: 1.6;
+        }
+        
+        .main-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            text-align: center;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+        
+        .store-logo {
+            width: 150px;
+            height: 150px;
+            margin: 0 auto 1rem;
+            border-radius: 50%;
+            border: 3px solid var(--secondary);
+            box-shadow: 0 0 25px rgba(255, 214, 0, 0.7);
+            padding: 8px;
+            background: rgba(0, 0, 0, 0.5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .store-logo img {
+            max-width: 100%;
+            max-height: 100%;
+            border-radius: 50%;
+            object-fit: contain;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 10px;
+        }
+        
+        .logo {
+            font-family: 'Bungee', cursive;
+            font-size: 3rem;
+            color: var(--secondary);
+            margin-bottom: 0.5rem;
+            text-shadow: 3px 3px 0 var(--primary);
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            color: var(--light);
+            margin-bottom: 1.5rem;
+        }
+        
+        .whatsapp-btn {
+            display: inline-block;
+            background: #25D366;
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-bottom: 2rem;
+            transition: all 0.3s;
+        }
+        
+        .whatsapp-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 15px rgba(37, 211, 102, 0.7);
+        }
+        
+        .whatsapp-btn i {
+            margin-right: 8px;
+        }
+        
+        /* Category Styles */
+        .category-title {
+            font-family: 'Bungee', cursive;
+            color: var(--secondary);
+            font-size: 1.8rem;
+            margin: 2rem 0 1rem;
+            text-align: center;
+            text-shadow: 2px 2px 0 var(--primary);
+        }
+        
+        /* Products Grid */
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+            padding: 20px 0;
+        }
+        
+        .product-card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 18px;
+            border-left: 4px solid var(--primary);
+            transition: transform 0.3s, box-shadow 0.3s;
+            backdrop-filter: blur(5px);
+        }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        .product-image {
+            width: 60px;
+            height: 60px;
+            border-radius: 12px;
+            object-fit: cover;
+            margin-bottom: 12px;
+            border: 2px solid var(--secondary);
+        }
+        
+        .product-title {
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+            color: var(--secondary);
+        }
+        
+        .product-price {
+            font-weight: 600;
+            font-size: 1.2rem;
+            color: var(--accent);
+            margin-bottom: 8px;
+        }
+        
+        /* Footer */
+        footer {
+            text-align: center;
+            margin-top: 2rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            .logo {
+                font-size: 2.2rem;
+            }
+            
+            .store-logo {
+                width: 120px;
+                height: 120px;
+            }
+            
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <header>
+            <div class="store-logo">
+                <img src="logo.jpeg" alt="Licia Store Logo">
+            </div>
+            <div class="logo">LICIA STORE</div>
+            <div class="tagline">PREMIUM BLOX FRUITS BOOSTING SERVICES</div>
+            <a href="https://wa.me/62895635929290" class="whatsapp-btn">
+                <i class="fab fa-whatsapp"></i> ORDER VIA WHATSAPP
+            </a>
+        </header>
+        
+        <!-- LEVEL -->
+        <h2 class="category-title">LEVEL</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Level Boost" class="product-image">
+                <div class="product-title">SEA 1 (100 Level)</div>
+                <div class="product-price">2K</div>
+            </div>
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Level Boost" class="product-image">
+                <div class="product-title">SEA 2 (100 Level)</div>
+                <div class="product-price">3K</div>
+            </div>
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Level Boost" class="product-image">
+                <div class="product-title">SEA 3 (100 Level)</div>
+                <div class="product-price">3K</div>
+            </div>
+        </div>
+        
+        <!-- MASTERY -->
+        <h2 class="category-title">MASTERY</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Mastery Boost" class="product-image">
+                <div class="product-title">100 Mas Melee/Sword</div>
+                <div class="product-price">3K</div>
+            </div>
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Mastery Boost" class="product-image">
+                <div class="product-title">100 Mas Fruit/Gun</div>
+                <div class="product-price">5K</div>
+            </div>
+        </div>
+        
+        <!-- RAID -->
+        <h2 class="category-title">RAID</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Raid" class="product-image">
+                <div class="product-title">Raid Normal 1X</div>
+                <div class="product-price">1K</div>
+            </div>
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Raid" class="product-image">
+                <div class="product-title">Raid Advance 1X</div>
+                <div class="product-price">2K</div>
+            </div>
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Raid" class="product-image">
+                <div class="product-title">Raid Law 1X</div>
+                <div class="product-price">2K</div>
+            </div>
+        </div>
+        
+        <!-- BELLY -->
+        <h2 class="category-title">BELLY</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Belly" class="product-image">
+                <div class="product-title">1M Belly (SEA 1)</div>
+                <div class="product-price">2K</div>
+            </div>
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Belly" class="product-image">
+                <div class="product-title">1M Belly (SEA 2)</div>
+                <div class="product-price">2K</div>
+            </div>
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Belly" class="product-image">
+                <div class="product-title">1M Belly (SEA 3)</div>
+                <div class="product-price">3K</div>
+            </div>
+        </div>
+        
+        <!-- SWORD -->
+        <h2 class="category-title">SWORD</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Sword" class="product-image">
+                <div class="product-title">CDK</div>
+                <div class="product-price">20K</div>
+            </div>
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Sword" class="product-image">
+                <div class="product-title">YAMA</div>
+                <div class="product-price">10K</div>
+            </div>
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Sword" class="product-image">
+                <div class="product-title">THUSITA</div>
+                <div class="product-price">15K</div>
+            </div>
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Sword" class="product-image">
+                <div class="product-title">SHARK ANCHOR</div>
+                <div class="product-price">25K</div>
+            </div>
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Sword" class="product-image">
+                <div class="product-title">SABER</div>
+                <div class="product-price">2K</div>
+            </div>
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Sword" class="product-image">
+                <div class="product-title">RENGOKU</div>
+                <div class="product-price">5K</div>
+            </div>
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Sword" class="product-image">
+                <div class="product-title">LEGENDARY SWORD</div>
+                <div class="product-price">5K</div>
+            </div>
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Sword" class="product-image">
+                <div class="product-title">TRUE TRIPLE KATANA</div>
+                <div class="product-price">20K</div>
+            </div>
+        </div>
+        
+        <!-- GUN -->
+        <h2 class="category-title">GUN</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Gun" class="product-image">
+                <div class="product-title">SKULL GUITAR</div>
+                <div class="product-price">10K</div>
+            </div>
+        </div>
+        
+        <!-- RACE -->
+        <h2 class="category-title">RACE</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Race" class="product-image">
+                <div class="product-title">GHOUL</div>
+                <div class="product-price">10K</div>
+            </div>
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Race" class="product-image">
+                <div class="product-title">CYBORG</div>
+                <div class="product-price">15K</div>
+            </div>
+        </div>
+        
+        <!-- UPGRADE RACE -->
+        <h2 class="category-title">UPGRADE RACE</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Race Upgrade" class="product-image">
+                <div class="product-title">RACE V2</div>
+                <div class="product-price">5K</div>
+            </div>
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Race Upgrade" class="product-image">
+                <div class="product-title">RACE V3</div>
+                <div class="product-price">7K</div>
+            </div>
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Race Upgrade" class="product-image">
+                <div class="product-title">RACE V4</div>
+                <div class="product-price">10K</div>
+            </div>
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Race Upgrade" class="product-image">
+                <div class="product-title">RACE V4 (Normal)</div>
+                <div class="product-price">12K</div>
+            </div>
+        </div>
+        
+        <!-- AURA COLORS -->
+        <h2 class="category-title">AURA COLORS</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Aura Color" class="product-image">
+                <div class="product-title">RARE</div>
+                <div class="product-price">3K</div>
+            </div>
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Aura Color" class="product-image">
+                <div class="product-title">LEGENDARY</div>
+                <div class="product-price">8K</div>
+            </div>
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Aura Color" class="product-image">
+                <div class="product-title">RAINBOW</div>
+                <div class="product-price">2K</div>
+            </div>
+        </div>
+        
+        <!-- FRAGMENT -->
+        <h2 class="category-title">FRAGMENT</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Fragment" class="product-image">
+                <div class="product-title">1000 Fragments</div>
+                <div class="product-price">2K</div>
+            </div>
+        </div>
+        
+        <!-- MATERIAL -->
+        <h2 class="category-title">MATERIAL</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Material" class="product-image">
+                <div class="product-title">REQ 10 Material</div>
+                <div class="product-price">6K</div>
+            </div>
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Material" class="product-image">
+                <div class="product-title">1 Dark Fragment</div>
+                <div class="product-price">17K</div>
+            </div>
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Material" class="product-image">
+                <div class="product-title">1K Bones</div>
+                <div class="product-price">3K</div>
+            </div>
+            <div class="product-card">
+                <img src="logo.jpeg" alt="Material" class="product-image">
+                <div class="product-title">100 Ectoplasm</div>
+                <div class="product-price">3K</div>
+            </div>
+        </div>
+        
+        <footer>
+            &copy; 2023 Licia Store. Not affiliated with Roblox or Blox Fruits.
+        </footer>
+    </div>
+</body>
+</html>
